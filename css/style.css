@@ -1,0 +1,93 @@
+main {
+  height: 100vh;
+  background: url("../images/bg-desktop.svg") no-repeat center;
+  background-size: cover;
+  background-color: hsl(257, 40%, 49%);
+}
+
+.logo {
+  padding: 3rem 0 2rem 5rem;
+}
+
+.info {
+  display: flex;
+}
+
+.info img {
+  margin: 0 0 0 5rem;
+  width: 50%;
+  height: 40%;
+  margin-top: 40px;
+}
+
+.info .text {
+  padding: 10px;
+  width: 35%;
+  margin: 3rem 4rem 3rem 3rem;
+  height: 400px;
+}
+
+.info .text h1 {
+  font-family: Poppins, sans-serif;
+  color: #fff;
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.info .text p {
+  font-family: open sans, sans-serif;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 1rem 1rem 1rem 0;
+}
+
+.btn-register {
+  background-color: #fff;
+  margin: 2.5rem 1rem 0 0;
+  padding: 1rem 1rem;
+  border-radius: 40px;
+  width: 15rem;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  display: flex;
+  width: 30%;
+  text-decoration: none;
+  color: hsl(257, 40%, 49%);
+  font-size: 20px;
+  font-family: Poppins, sans-serif;
+  display: flex;
+  justify-content: center;
+  transition: 0.2s ease;
+}
+
+.btn-register:hover {
+  background-color: hsl(300, 69%, 71%);
+  color: #fff;
+  box-shadow: rgba(0, 0, 0, 0.55) 0px 5px 15px;
+}
+
+.socials {
+  font-size: 26px;
+  display: flex;
+  justify-content: flex-end;
+  margin-right: 100px;
+}
+
+.socials a {
+  border: solid 2px #fff;
+  border-radius: 100px;
+  height: 50px;
+  width: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.socials a:hover {
+    border: solid 2px hsl(300, 69%, 71%);
+    color: hsl(300, 69%, 71%);
+}
